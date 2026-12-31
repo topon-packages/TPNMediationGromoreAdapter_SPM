@@ -17,8 +17,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AnyThinkGromoreAdapter",
-            url: "https://topon-sdk-release.oss-accelerate.aliyuncs.com/TPN_Release/iosnetwork_2/AnyThinkGromoreAdapter/8.0.2.2.0/AnyThinkGromoreAdapter-8.0.2.2.0.zip",
-            checksum: "TODO_CHECKSUM"
+            url: "https://topon-sdk-release.oss-accelerate.aliyuncs.com/TPN_Release/iosnetwork_2/AnyThinkGromoreAdapter/80002.2.0/AnyThinkGromoreAdapter-80002.2.0.zip",
+            checksum: "71d93db1a3b94b93c52ddf439067965f46efaba9310627fc5d99a10735a2f7af"
         ),
         .target(
             name: "TPNMediationGromoreAdapterTarget",
